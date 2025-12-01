@@ -1,0 +1,21 @@
+.header{
+    background-color: brown;
+}
+.sidebar{
+    background-color: rgb(10, 85, 85);
+}
+.main{
+    background-color: blueviolet;
+    margin-left: 10px ;
+}
+.footer{
+    background-color: rgb(227, 141, 35);
+}
+.div{
+    display: flex;
+    flex-direction: row;
+}
+.wrapper{
+max-width: 900px;
+ margin: auto;
+}

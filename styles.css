@@ -1,0 +1,21 @@
+.content{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.sidebar{
+    background-color: brown;
+}
+.header{
+    background-color: blue;
+}
+.main{
+    background-color: rgb(64, 140, 227);
+    margin-right: 10px;
+}
+.footer{
+    background-color: rgb(226, 81, 171);
+}
+.wrapper{
+    max-width: 900px;
+    margin: auto;
+}
